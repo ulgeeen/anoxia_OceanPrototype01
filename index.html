@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet">
+  <title>ANOXIA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="pollution-controls">
+    <button onclick="triggerPollution('MP')">MICROPLASTIC</button>
+    <button onclick="triggerPollution('CO2')">CO2</button>
+    <button onclick="triggerPollution('NP')">N/P</button>
+  </div>
+
+  <div id="nav-toggle">
+    <button onclick="location.href='dataviz.html'">DATA SPECIMEN →</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.10.0/p5.min.js"></script>
+  <script src="sketch.js"></script>
+  <script src="jellyfish.js"></script>
+  <script src="panels/phPanel.js"></script>
+  <script src="panels/o2Panel.js"></script>
+  <script src="panels/tempPanel.js"></script>
+  <script src="panels/scaleRuler.js"></script>
+  <script src="panel.js"></script>
+  <script src="mplastic.js"></script>
+  <script src="pollutant.js"></script>
+</body>
+
+</html>
